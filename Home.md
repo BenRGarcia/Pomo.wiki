@@ -4,7 +4,15 @@
 
 ### Backend
 
-**On the web security front:**
+**On the web security front**
+
+Great care was taken to ensure:
+   * authenticated user sessions could only occur over HTTPS
+   * user data was disposed of after authentication to prevent accidental logging or disclosure
+   * passwords were salted and hashed for numerous rounds using a variant of the Blowfish algorithm, the current industry standard of hashing algorithms designed for hashing passwords
+   * 
+
+#### Tools
 
 1. User authentication/password storage, implemented with:
     * passport
