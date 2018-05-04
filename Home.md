@@ -5,6 +5,6 @@
 **On the web security front**
 
 1. User authentication and session management, implemented with:
-  * Passport.js, local strategy
-  * Express-session
-  * T
+    * Passport.js, local strategy
+    * Express-session
+    * T
