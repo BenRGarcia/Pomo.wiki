@@ -13,6 +13,7 @@ Great care was taken to ensure:
    * session cookies expire if inactive for a reasonable duration of time
    * rate limiting was established to help mitigate denial of service attacks
    * measures were taken to reduce the possibility of cross-site request forgery and scripting
+   * all user input was sanitized before exposing directly to the database
 
 #### Tools
 
