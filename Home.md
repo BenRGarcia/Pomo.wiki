@@ -8,10 +8,11 @@
 
 Great care was taken to ensure:
    * authenticated user sessions could only occur over HTTPS
-   * user data was disposed of on the server side after authentication to prevent accidental logging or disclosure
+   * after authentication on the server side, user data was sanitized to prevent accidental logging or disclosure
    * passwords were salted and hashed for numerous rounds using a variant of the Blowfish algorithm, the current industry standard of hashing algorithms designed for hashing passwords
-   * session cookies expire if inactive for a short duration of time
-   * rate limiting was established to mitigate DNS attacks
+   * session cookies expire if inactive for a reasonable duration of time
+   * rate limiting was established to help mitigate denial of service attacks
+   * measures were taken to reduce the possibility of cross-site request forgery and scripting
 
 #### Tools
 
